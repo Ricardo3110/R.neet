@@ -1,5 +1,5 @@
 {
-  "Version": "1.1.316",
+  "Version": "1.1.317",
   "ReleaseNotes": "BEM SUCEDIDA!!
 ",
   "UrlUpdate": "https://raw.githubusercontent.com/Ricardo3110/R.neet/main/R.net-update",
@@ -50,9 +50,9 @@
  
 
 {
-      "Name": "VIVO-2 (CDN-GCORE)🟢",
+      "Name": "VIVO-2 (TCP)🟢",
       "FLAG": "vivo",
-      "Payload": "[delay_split]HTTP/1.1 101 WebSocket[lf][lf]",
+      "Payload": "GET / HTTP/1.1[crlf]Host:w.waze.com[crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf] [crlf]",
       "SNI": "",
       "TlsIP": "",
       "ProxyIP": "149.78.186.180",
